@@ -297,7 +297,7 @@ var CFG = {
   function tick(){
     if(document.hidden || !state.token) return;
     read(state.cursor).then(function(rows){
-      setConn(true, "متصل");
+      setConn(true, "نسخة معاينة للتصميم");
       if(rows && rows.length){
         rows.forEach(function(r){
           if(!state.msgs.some(function(m){ return m.id === r.id; })) state.msgs.push(r);
